@@ -10,7 +10,7 @@ Shared header + mobile nav script:
 
 Images and logos live in assets/ (hero-banner-source.jpg, hero-merch.jpg, mpp_logo.svg, etc.).
 
-Navigation: Home, About Us, Our Team, Why Metro?, EQP Program, plus Search Products.
+Navigation: Home, About Us, Our Team, Why Metro?, EQP Program, plus Search Products and ProStore Login.
 Active page shows the orange underline; hover turns links orange with a slight size bump.
 
 Search / catalog buttons link to the live Proforma ESP catalog:
