@@ -1,6 +1,6 @@
 /**
  * Metro site — shared interactivity for homepage + interior pages.
- * Mobile nav (same header everywhere) + optional custom-project dialog.
+ * Mobile nav only; Start-a-Project CTAs now link out to the Microsoft Form.
  */
 (function () {
   const toggle = document.querySelector(".nav-toggle");
@@ -38,32 +38,4 @@
       });
     });
   }
-
-  // --- Custom project modal (homepage only) ---
-  const projectDialog = document.getElementById("custom-project");
-  const projectSent = document.getElementById("project-sent");
-  if (!projectDialog || !projectSent) return;
-
-  const form = projectDialog.querySelector("form");
-
-  document.querySelectorAll("[data-open-project]").forEach((button) => {
-    button.addEventListener("click", () => {
-      form.reset();
-      projectDialog.showModal();
-    });
-  });
-
-  projectDialog.querySelectorAll("[data-close]").forEach((button) => {
-    button.addEventListener("click", () => projectDialog.close());
-  });
-
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
-    projectDialog.close();
-    projectSent.showModal();
-  });
-
-  projectSent.querySelectorAll("[data-close-sent]").forEach((button) => {
-    button.addEventListener("click", () => projectSent.close());
-  });
 })();

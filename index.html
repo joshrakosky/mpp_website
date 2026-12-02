@@ -269,7 +269,7 @@
     <section class="footer-cta" id="cta" aria-labelledby="cta-heading">
       <div class="container cta-inner">
         <h2 id="cta-heading">Ready to Bring Your Brand to Life?</h2>
-        <button type="button" class="btn btn-primary btn-lg" data-open-project>Start a Project <span aria-hidden="true">&gt;</span></button>
+        <a class="btn btn-primary btn-lg" href="https://forms.cloud.microsoft/r/cN8DgVwJJU" target="_blank" rel="noopener noreferrer">Start a Project <span aria-hidden="true">&gt;</span></a>
       </div>
     </section>
   </main>
@@ -279,62 +279,6 @@
       <p>&copy; <span id="year"></span> Metro Printed Products.</p>
     </div>
   </footer>
-
-  <!-- Custom project request — same flow as syk_homepage, Metro-styled -->
-  <dialog class="modal" id="custom-project" aria-labelledby="project-title">
-    <form class="modal__panel" method="dialog">
-      <div class="modal__head">
-        <h2 id="project-title">Start a Custom Project</h2>
-        <button type="button" class="modal__close" data-close aria-label="Close">
-          <span aria-hidden="true">&times;</span>
-        </button>
-      </div>
-      <p class="modal__lead">Tell us who to reach and what you need in hand.</p>
-
-      <div class="modal__grid">
-        <label>Full name
-          <input type="text" name="name" autocomplete="name" required />
-        </label>
-        <label>Email
-          <input type="email" name="email" autocomplete="email" required />
-        </label>
-        <label>Phone
-          <input type="tel" name="phone" autocomplete="tel" />
-        </label>
-        <label>Department
-          <input type="text" name="department" autocomplete="organization" />
-        </label>
-      </div>
-
-      <label>Scope of work
-        <textarea name="scope" rows="5" required placeholder="Quantities, products, branding, budget, shipping, and anything the team should know."></textarea>
-      </label>
-      <label>In-hands date
-        <input type="date" name="in-hands" required />
-      </label>
-
-      <div class="modal__actions">
-        <button type="button" class="btn btn-ghost-dark" data-close>Cancel</button>
-        <button type="submit" class="btn btn-primary" value="submit">Submit request</button>
-      </div>
-    </form>
-  </dialog>
-
-  <!-- Visual confirmation only — form does not send yet -->
-  <dialog class="modal" id="project-sent" aria-labelledby="project-sent-title">
-    <div class="modal__panel">
-      <div class="modal__head">
-        <h2 id="project-sent-title">Request received</h2>
-        <button type="button" class="modal__close" data-close-sent aria-label="Close">
-          <span aria-hidden="true">&times;</span>
-        </button>
-      </div>
-      <p class="modal__lead">A rep will contact you within 30 minutes. If you have any questions, please reach out to <a href="mailto:metroinfo@proforma.com">metroinfo@proforma.com</a>.</p>
-      <div class="modal__actions">
-        <button type="button" class="btn btn-primary" data-close-sent>Close</button>
-      </div>
-    </div>
-  </dialog>
 
   <script src="js/main.js"></script>
 </body>
