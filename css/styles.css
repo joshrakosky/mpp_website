@@ -675,13 +675,14 @@ a.value-item:hover {
   background: var(--white);
 }
 
+/* Stack the headline and Start a Project button, centered as one group */
 .cta-inner {
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  flex-wrap: wrap;
-  gap: 1.25rem 1.75rem;
-  text-align: left;
+  gap: 1.25rem;
+  text-align: center;
 }
 
 .footer-cta h2 {
@@ -701,6 +702,29 @@ a.value-item:hover {
 
 .footer-inner p {
   margin: 0;
+}
+
+/* Resource links above the footer credit line, centered on every page */
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.45rem 1.25rem;
+  margin: 0 0 0.55rem;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-links a:hover,
+.footer-links a:focus-visible {
+  color: var(--orange);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 /* ---------- Responsive ---------- */
@@ -1287,6 +1311,74 @@ a.value-item:hover {
 }
 
 /* .site-footer lives with the homepage footer block above — shared by all pages */
+
+/* ---------- E-Catalogs ----------
+   Cover cards in a grid, similar to the reference catalog library.
+   The cover is the link and opens the online catalog in a new tab. */
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem 2.25rem;
+  align-items: start;
+}
+
+.catalog-card {
+  min-width: 0;
+}
+
+.catalog-cover {
+  display: block;
+  background: var(--white);
+  border: 1px solid #333;
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.catalog-cover img {
+  width: 100%;
+  height: auto;
+}
+
+.catalog-cover:hover,
+.catalog-cover:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(0, 51, 102, 0.16);
+  outline: none;
+}
+
+.catalog-title {
+  margin: 0.9rem 0 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--navy);
+}
+
+.catalog-title a {
+  text-decoration: none;
+}
+
+.catalog-title a:hover,
+.catalog-title a:focus-visible {
+  color: var(--orange);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 800px) {
+  .catalog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .catalog-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 340px;
+  }
+}
 
 @media (max-width: 900px) {
   .two-col {
