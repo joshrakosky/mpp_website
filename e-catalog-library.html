@@ -74,65 +74,152 @@
       -->
       <div class="catalog-grid">
         <article class="catalog-card">
-          <a
-            class="catalog-cover"
-            href="https://viewer.zoomcatalog.com/essentials-2026-cc"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Open Essentials 2026 catalog in a new tab"
-          >
-            <img
-              src="assets/essentials-2026-cc.jpg"
-              alt="Essentials 2026 catalog cover"
-              width="1224"
-              height="1512"
-            />
-          </a>
-          <h2 class="catalog-title">
-            <a href="https://viewer.zoomcatalog.com/essentials-2026-cc" target="_blank" rel="noopener noreferrer">Essentials 2026</a>
-          </h2>
+          <!-- Front shows the cover; the flip button turns the card to the details on the back -->
+          <div class="catalog-flip">
+            <div class="catalog-flip-inner">
+              <div class="catalog-face catalog-front">
+                <a
+                  class="catalog-cover"
+                  href="https://viewer.zoomcatalog.com/essentials-2026-cc"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open Essentials 2026 catalog in a new tab"
+                >
+                  <img
+                    src="assets/essentials-2026-cc.jpg"
+                    alt="Essentials 2026 catalog cover"
+                    width="1224"
+                    height="1512"
+                  />
+                </a>
+              </div>
+              <div class="catalog-face catalog-back" id="essentials-2026-details" aria-hidden="true" inert>
+                <h3>Essentials 2026</h3>
+                <p class="catalog-detail-label">Brands Included</p>
+                <!-- Placeholder until the brand list for this catalog is provided -->
+                <p>Brand details are coming soon.</p>
+                <a class="catalog-back-link" href="https://viewer.zoomcatalog.com/essentials-2026-cc" target="_blank" rel="noopener noreferrer" tabindex="-1">View catalog</a>
+              </div>
+            </div>
+          </div>
+          <div class="catalog-meta">
+            <h2 class="catalog-title">
+              <a href="https://viewer.zoomcatalog.com/essentials-2026-cc" target="_blank" rel="noopener noreferrer">Essentials 2026</a>
+            </h2>
+            <button
+              class="catalog-flip-button"
+              type="button"
+              aria-expanded="false"
+              aria-controls="essentials-2026-details"
+              aria-label="Show details for Essentials 2026"
+              title="Show catalog details"
+            >
+              <!-- Information "i" icon; the button's round border forms the circle around it -->
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <text x="12" y="18.6" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic" font-weight="700" fill="currentColor">i</text>
+              </svg>
+            </button>
+          </div>
         </article>
 
         <!-- Spring 2026 New Arrivals: cover from spring-new-arrivals-2026-cc.pdf -->
         <article class="catalog-card">
-          <a
-            class="catalog-cover"
-            href="https://viewer.zoomcatalog.com/spring-new-arrivals-2026-cc"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Open Spring 2026 New Arrivals catalog in a new tab"
-          >
-            <img
-              src="assets/spring-new-arrivals-2026-cc.jpg"
-              alt="Spring 2026 New Arrivals catalog cover"
-              width="1247"
-              height="1512"
-            />
-          </a>
-          <h2 class="catalog-title">
-            <a href="https://viewer.zoomcatalog.com/spring-new-arrivals-2026-cc" target="_blank" rel="noopener noreferrer">Spring 2026 New Arrivals</a>
-          </h2>
+          <!-- Front shows the cover; the flip button turns the card to the details on the back -->
+          <div class="catalog-flip">
+            <div class="catalog-flip-inner">
+              <div class="catalog-face catalog-front">
+                <a
+                  class="catalog-cover"
+                  href="https://viewer.zoomcatalog.com/spring-new-arrivals-2026-cc"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open Spring 2026 New Arrivals catalog in a new tab"
+                >
+                  <img
+                    src="assets/spring-new-arrivals-2026-cc.jpg"
+                    alt="Spring 2026 New Arrivals catalog cover"
+                    width="1247"
+                    height="1512"
+                  />
+                </a>
+              </div>
+              <div class="catalog-face catalog-back" id="spring-new-arrivals-2026-details" aria-hidden="true" inert>
+                <h3>Spring 2026 New Arrivals</h3>
+                <p class="catalog-detail-label">Brands Included</p>
+                <!-- Placeholder until the brand list for this catalog is provided -->
+                <p>Brand details are coming soon.</p>
+                <a class="catalog-back-link" href="https://viewer.zoomcatalog.com/spring-new-arrivals-2026-cc" target="_blank" rel="noopener noreferrer" tabindex="-1">View catalog</a>
+              </div>
+            </div>
+          </div>
+          <div class="catalog-meta">
+            <h2 class="catalog-title">
+              <a href="https://viewer.zoomcatalog.com/spring-new-arrivals-2026-cc" target="_blank" rel="noopener noreferrer">Spring 2026 New Arrivals</a>
+            </h2>
+            <button
+              class="catalog-flip-button"
+              type="button"
+              aria-expanded="false"
+              aria-controls="spring-new-arrivals-2026-details"
+              aria-label="Show details for Spring 2026 New Arrivals"
+              title="Show catalog details"
+            >
+              <!-- Information "i" icon; the button's round border forms the circle around it -->
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <text x="12" y="18.6" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic" font-weight="700" fill="currentColor">i</text>
+              </svg>
+            </button>
+          </div>
         </article>
 
         <!-- Fall 2026 New Arrivals: cover from fall-arrivals-2026-cc.pdf. Title includes "New" to match Spring. -->
         <article class="catalog-card">
-          <a
-            class="catalog-cover"
-            href="https://viewer.zoomcatalog.com/fall-arrivals-2026-cc"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Open Fall 2026 New Arrivals catalog in a new tab"
-          >
-            <img
-              src="assets/fall-arrivals-2026-cc.jpg"
-              alt="Fall 2026 New Arrivals catalog cover"
-              width="1247"
-              height="1512"
-            />
-          </a>
-          <h2 class="catalog-title">
-            <a href="https://viewer.zoomcatalog.com/fall-arrivals-2026-cc" target="_blank" rel="noopener noreferrer">Fall 2026 New Arrivals</a>
-          </h2>
+          <!-- Front shows the cover; the flip button turns the card to the details on the back -->
+          <div class="catalog-flip">
+            <div class="catalog-flip-inner">
+              <div class="catalog-face catalog-front">
+                <a
+                  class="catalog-cover"
+                  href="https://viewer.zoomcatalog.com/fall-arrivals-2026-cc"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Open Fall 2026 New Arrivals catalog in a new tab"
+                >
+                  <img
+                    src="assets/fall-arrivals-2026-cc.jpg"
+                    alt="Fall 2026 New Arrivals catalog cover"
+                    width="1247"
+                    height="1512"
+                  />
+                </a>
+              </div>
+              <div class="catalog-face catalog-back" id="fall-arrivals-2026-details" aria-hidden="true" inert>
+                <h3>Fall 2026 New Arrivals</h3>
+                <p class="catalog-detail-label">Brands Included</p>
+                <!-- Placeholder until the brand list for this catalog is provided -->
+                <p>Brand details are coming soon.</p>
+                <a class="catalog-back-link" href="https://viewer.zoomcatalog.com/fall-arrivals-2026-cc" target="_blank" rel="noopener noreferrer" tabindex="-1">View catalog</a>
+              </div>
+            </div>
+          </div>
+          <div class="catalog-meta">
+            <h2 class="catalog-title">
+              <a href="https://viewer.zoomcatalog.com/fall-arrivals-2026-cc" target="_blank" rel="noopener noreferrer">Fall 2026 New Arrivals</a>
+            </h2>
+            <button
+              class="catalog-flip-button"
+              type="button"
+              aria-expanded="false"
+              aria-controls="fall-arrivals-2026-details"
+              aria-label="Show details for Fall 2026 New Arrivals"
+              title="Show catalog details"
+            >
+              <!-- Information "i" icon; the button's round border forms the circle around it -->
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <text x="12" y="18.6" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-style="italic" font-weight="700" fill="currentColor">i</text>
+              </svg>
+            </button>
+          </div>
         </article>
       </div>
     </div>
@@ -149,6 +236,7 @@
     <p>&copy; <span id="year"></span> Metro Printed Products.</p>
   </footer>
 
-  <script src="js/main.js"></script>
+  <!-- Version query makes sure browsers load the script that includes the catalog flip behavior -->
+  <script src="js/main.js?v=2"></script>
 </body>
 </html>

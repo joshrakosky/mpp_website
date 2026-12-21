@@ -1347,12 +1347,136 @@ a.value-item:hover {
   outline: none;
 }
 
+/* Title on the left, small flip button aligned to the right edge of the cover */
+.catalog-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 0.9rem;
+}
+
 .catalog-title {
-  margin: 0.9rem 0 0;
+  margin: 0;
   font-size: 1.05rem;
   font-weight: 700;
   line-height: 1.35;
   color: var(--navy);
+}
+
+/* Flip card: front is the cover, back shows catalog information */
+.catalog-flip {
+  perspective: 1400px;
+}
+
+.catalog-flip-inner {
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.65s ease;
+}
+
+.catalog-card.is-flipped .catalog-flip-inner {
+  transform: rotateY(180deg);
+}
+
+.catalog-face {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.catalog-back {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 1.5rem;
+  background: var(--navy);
+  border: 1px solid var(--navy);
+  box-shadow: var(--shadow-card);
+  color: var(--white);
+  text-align: center;
+  transform: rotateY(180deg);
+  overflow: auto;
+}
+
+.catalog-back h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.catalog-back p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.catalog-back .catalog-detail-label {
+  color: var(--orange);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.catalog-back-link {
+  align-self: center;
+  margin-top: 0.75rem;
+  padding: 0.55rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 5px;
+  color: var(--white);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.catalog-back-link:hover,
+.catalog-back-link:focus-visible {
+  background: var(--orange);
+  border-color: var(--orange);
+}
+
+.catalog-flip-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 1.5px solid var(--navy);
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--navy);
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+/* Size the information "i" so it fills the round button, similar to the reference icon */
+.catalog-flip-button svg {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.catalog-flip-button:hover,
+.catalog-flip-button:focus-visible,
+.catalog-card.is-flipped .catalog-flip-button {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: var(--white);
+  outline: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .catalog-flip-inner {
+    transition: none;
+  }
 }
 
 .catalog-title a {
